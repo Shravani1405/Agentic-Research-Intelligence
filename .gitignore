@@ -1,0 +1,31 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local databases and uploaded documents
+local_qdrant/
+uploaded_documents/
+
+# Model files
+.cache/
+models/
+*.gguf
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
